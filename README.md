@@ -108,8 +108,8 @@ Unauthorized port scanning may be illegal in your jurisdiction.
 ## Author
 
 **Your Name**
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
+- GitHub: [andro73787](https://github.com/andro73787
+- LinkedIn: [.... ](https://linkedin.com/in/yourprofile)
 
 ## License
 
